@@ -42,7 +42,7 @@
 - البيانات على التلفاز تُحذف من التلفاز نفسه، أو بإزالة تطبيق مشهد عنه.
 
 ## التواصل
-للأسئلة عن الخصوصية: افتح بلاغًا في https://github.com/rougi794/mashhad/issues
+للأسئلة عن الخصوصية: افتح بلاغًا في https://github.com/mashhad-app/mashhad/issues
 
 ---
 
@@ -74,4 +74,4 @@ about the child outside the TV.
 **Deletion.** Removing a TV from the app, or uninstalling the app, deletes what it stored on the phone. Data on the TV is
 deleted on the TV or by uninstalling Mashhad there.
 
-**Contact.** Open an issue at https://github.com/rougi794/mashhad/issues
+**Contact.** Open an issue at https://github.com/mashhad-app/mashhad/issues
